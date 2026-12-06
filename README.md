@@ -24,7 +24,7 @@ Classify medical transcriptions into their medical specialty.
 - `app.py`: Streamlit web app
 - `model.pkl`, `vectorizer.pkl`: saved model and TF-IDF vectorizer
 - `requirements.txt`: libraries
-- `NLP_Project.ipynb`: full notebook
+- `FA24-BBD-049_NLP_Project.ipynb`: full notebook
 
 ## Run locally
 pip install -r requirements.txt
